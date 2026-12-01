@@ -1,0 +1,13 @@
+{
+  "site": "akiramusic",
+  "industry": "music-education",
+  "style": { "primary": "#11 Dark Luxury", "supporting": ["#16 3D / Spatial UI"], "layout": ["#65 Immersive Full-Screen", "#62 Asymmetric Grid Design"], "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Raleway"],
+  "palette": ["#bd1f68", "#17131d", "#f4efe8"],
+  "hero": "cinematic split composition with full-height violin photography, oversized typography and a perspective vinyl sculpture",
+  "sections": ["3D image hero", "split academy story with experience facts", "interactive program deck", "three-panel age groups", "asymmetric real-class gallery", "parent quote carousel", "compact contact and footer"],
+  "motifs": ["concentric vinyl grooves", "musical staff lines derived from the logo's rising sun"],
+  "components": ["VinylSculpture", "ProgramExplorer", "GalleryLightbox", "TestimonialCarousel"],
+  "header": "sticky, original logo left, sentence-case navigation right",
+  "footer": "compact deep-plum footer with contact, hours and social links"
+}

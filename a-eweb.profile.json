@@ -1,0 +1,30 @@
+{
+  "site": "akiramusic",
+  "originalUrl": "https://akiramusic.com",
+  "originalDomain": "akiramusic.com",
+  "siteType": "single-page",
+  "industry": "music-education",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Raleway", "allowed": ["Raleway"], "maxFamilies": 1 },
+  "colours": { "brand": ["#bd1f68", "#17131d"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#65 Immersive Full-Screen", "#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": ["Raleway is an original site font and the closest source-family match to the geometric logo lettering.", "All imagery is downloaded from the original website at full available resolution."]
+}
